@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* فونت‌های فارسی */
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('../assets/fonts/Vazirmatn.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Shabnam';
+  src: url('../assets/fonts/Shabnam.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Sahel';
+  src: url('../assets/fonts/Sahel.woff2') format('woff2');
+  font-display: swap;
+}
+
+html {
+  font-family: 'Vazirmatn', sans-serif;
+  direction: rtl;
+  background-color: #FFF8E1; /* رنگ کرم سنتی */
+  color: #3b3b3b;
+}
+
+/* بک‌گراند طلایی قابل تنظیم */
+.bg-gold {
+  background-color: #D4AF37;
+}
+
+/* حالت دارک */
+.dark {
+  background-color: #1E1E1E;
+  color: #f5f5f5;
+}
+
+/* اسکرول‌بار سفارشی */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #b87333; /* مسی */
+  border-radius: 6px;
+}
+
+/* انیمیشن Fade */
+.fade-in {
+  animation: fadeIn 0.4s ease-in-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0 }
+  to { opacity: 1 }
+}

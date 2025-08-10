@@ -1,0 +1,45 @@
+/* انیمیشن باز شدن کارت */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-in-up {
+  animation: slideInUp 0.4s ease-out both;
+}
+
+/* انیمیشن چرخش طلایی */
+@keyframes spinGold {
+  0% {
+    transform: rotate(0deg);
+    color: #D4AF37;
+  }
+  100% {
+    transform: rotate(360deg);
+    color: #FFD700;
+  }
+}
+
+.spin-gold {
+  animation: spinGold 1s linear infinite;
+}
+
+/* فید این */
+.fade-in {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
